@@ -3,29 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kawiarnia Ziarenko</title>
+    <title>Kawiarnia Ziarenko | Styl Boho</title>
+    <!-- Import eleganckich czcionek w stylu Boho -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
     <style>
-        /* Paleta kolorów: brązy i beże */
         :root {
-            --primary-brown: #4e342e;
-            --light-brown: #795548;
-            --beige: #f5f5dc;
-            --dark-beige: #d7ccc8;
-            --white: #ffffff;
+            --cappuccino: #c2b2a3;
+            --boho-beige: #f5ebe0;
+            --dark-brown: #4e342e;
+            --soft-brown: #8d7b68;
+            --accent-gold: #d4a373;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
         body {
             margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--beige);
-            color: var(--primary-brown);
-            line-height: 1.6;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--boho-beige);
+            color: var(--dark-brown);
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Pasek nawigacji */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(245, 235, 224, 0.95);
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: var(--dark-brown);
+            font-weight: 400;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-gold);
         }
 
         /* Hero Section */
         .hero {
-            height: 80vh;
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
                         url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1350&q=80');
             background-size: cover;
             background-position: center;
@@ -33,86 +70,124 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
+            color: white;
             text-align: center;
-            color: var(--white);
-            padding: 0 20px;
         }
 
         .hero h1 {
-            font-size: 4rem;
-            margin-bottom: 10px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
-        }
-
-        .btn-menu {
-            display: inline-block;
-            padding: 15px 40px;
-            background-color: var(--light-brown);
-            color: var(--white);
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: bold;
-            transition: background 0.3s ease;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-        }
-
-        .btn-menu:hover {
-            background-color: var(--primary-brown);
-        }
-
-        /* Sekcja O nas */
-        .about {
-            padding: 80px 20px;
-            max-width: 800px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .about h2 {
-            font-size: 2.5rem;
-            color: var(--primary-brown);
+            font-size: 4.5rem;
             margin-bottom: 20px;
         }
 
-        /* Stopka */
-        footer {
-            background-color: var(--primary-brown);
-            color: var(--dark-beige);
-            padding: 40px 20px;
-            text-align: center;
-            font-size: 0.9rem;
+        .btn-gold {
+            padding: 15px 40px;
+            background-color: var(--accent-gold);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s;
         }
 
-        footer p {
-            margin: 5px 0;
+        .btn-gold:hover {
+            transform: scale(1.05);
+        }
+
+        /* Sekcja O Nas */
+        .section {
+            padding: 100px 20px;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Sekcja Menu - Styl Boho Cappuccino */
+        #menu {
+            background-color: var(--cappuccino);
+            padding: 80px 20px;
+            border-radius: 50px 50px 0 0;
+            color: white;
+        }
+
+        .menu-list {
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            margin: 40px auto;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding: 15px 0;
+            font-size: 1.2rem;
+        }
+
+        /* Stopka / Lokalizacje */
+        footer {
+            background-color: var(--dark-brown);
+            color: var(--boho-beige);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .address {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
         }
 
         @media (max-width: 600px) {
             .hero h1 { font-size: 2.5rem; }
+            nav a { margin: 0 10px; font-size: 0.7rem; }
         }
     </style>
 </head>
 <body>
 
-    <!-- Sekcja Hero -->
+    <nav>
+        <a href="#about">O nas</a>
+        <a href="#menu">Menu</a>
+        <a href="#kariera">Kariera</a>
+        <a href="#lokalizacje">Lokalizacje</a>
+    </nav>
+
     <header class="hero">
-        <h1>Kawiarnia Ziarenko</h1>
-        <p>Twoje ulubione miejsce na poranną kawę</p>
-        <a href="#menu" class="btn-menu">Menu</a>
+        <h1>Ziarenko</h1>
+        <p>Ciepło, spokój i aromat świeżo mielonej kawy.</p>
+        <a href="#menu" class="btn-gold">Zobacz Menu</a>
     </header>
 
-    <!-- Sekcja O nas -->
-    <section class="about">
-        <h2>O nas</h2>
-        <p>W "Ziarenku" wierzymy, że każda filiżanka kawy to osobna historia. Selekcjonujemy najlepsze ziarna z całego świata, aby dostarczyć Ci niezapomnianych wrażeń smakowych w przytulnej, domowej atmosferze.</p>
+    <section id="about" class="section">
+        <h2>Nasza Historia</h2>
+        <p>Ziarenko to miejsce zrodzone z miłości do rzemiosła i naturalności. W naszym wnętrzu w stylu boho odnajdziesz spokój, a każda filiżanka kawy jest przygotowywana z najwyższą starannością przez naszych baristów.</p>
     </section>
 
-    <!-- Stopka -->
-    <footer>
-        <p><strong>Kawiarnia Ziarenko</strong></p>
-        <p>ul. Aromatyczna 15, 00-001 Warszawa</p>
-        <p>Godziny otwarcia: Pon - Pt: 7:00 - 20:00 | Sob - Nd: 9:00 - 21:00</p>
-        <p>&copy; 2026 Ziarenko. Wszelkie prawa zastrzeżone.</p>
+    <section id="menu">
+        <div class="section">
+            <h2>Karta Napojów</h2>
+            <ul class="menu-list">
+                <li class="menu-item"><span>1. Kawa czarna</span> <span>15 PLN</span></li>
+                <li class="menu-item"><span>2. Kawa biała</span> <span>20 PLN</span></li>
+                <li class="menu-item"><span>3. Latte</span> <span>21 PLN</span></li>
+                <li class="menu-item"><span>4. Cappuccino</span> <span>22 PLN</span></li>
+                <li class="menu-item"><span>5. Woda</span> <span>10 PLN</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="kariera" class="section">
+        <h2>Kariera</h2>
+        <p>Dołącz do naszego zespołu! Szukamy pasjonatów, dla których kawa to coś więcej niż napój. Napisz do nas.</p>
+    </section>
+
+    <footer id="lokalizacje">
+        <h2>Lokalizacje</h2>
+        <p class="address">Wilcza Góra 22</p>
+        <p>Warszawa | Kraków | Wrocław</p>
+        <hr style="opacity: 0.2; margin: 30px 0;">
+        <p>&copy; 2026 Kawiarnia Ziarenko. Zapraszamy serdecznie.</p>
     </footer>
 
 </body>
