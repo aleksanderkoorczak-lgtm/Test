@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawiarnia Ziarenko</title>
+    <style>
+        /* Paleta kolorów: brązy i beże */
+        :root {
+            --primary-brown: #4e342e;
+            --light-brown: #795548;
+            --beige: #f5f5dc;
+            --dark-beige: #d7ccc8;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--beige);
+            color: var(--primary-brown);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .btn-menu {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--light-brown);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .btn-menu:hover {
+            background-color: var(--primary-brown);
+        }
+
+        /* Sekcja O nas */
+        .about {
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2.5rem;
+            color: var(--primary-brown);
+            margin-bottom: 20px;
+        }
+
+        /* Stopka */
+        footer {
+            background-color: var(--primary-brown);
+            color: var(--dark-beige);
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sekcja Hero -->
+    <header class="hero">
+        <h1>Kawiarnia Ziarenko</h1>
+        <p>Twoje ulubione miejsce na poranną kawę</p>
+        <a href="#menu" class="btn-menu">Menu</a>
+    </header>
+
+    <!-- Sekcja O nas -->
+    <section class="about">
+        <h2>O nas</h2>
+        <p>W "Ziarenku" wierzymy, że każda filiżanka kawy to osobna historia. Selekcjonujemy najlepsze ziarna z całego świata, aby dostarczyć Ci niezapomnianych wrażeń smakowych w przytulnej, domowej atmosferze.</p>
+    </section>
+
+    <!-- Stopka -->
+    <footer>
+        <p><strong>Kawiarnia Ziarenko</strong></p>
+        <p>ul. Aromatyczna 15, 00-001 Warszawa</p>
+        <p>Godziny otwarcia: Pon - Pt: 7:00 - 20:00 | Sob - Nd: 9:00 - 21:00</p>
+        <p>&copy; 2026 Ziarenko. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+</body>
+</html>
